@@ -466,7 +466,7 @@ function Utility.joinFeature(originalIcon, parentIcon, iconsArray, scrollingFram
 		if parentHasNoChildren and not parentIcon.isAnOverflow then
 			parentIcon:setEnabled(false)
 		end
-		updateAlignent()
+		originalIcon:setAlignment(originalIcon.originalAlignment)
 
 	end)
 
